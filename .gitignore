@@ -1,0 +1,65 @@
+# Credentials and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python caches, build products and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+env/
+.conda/
+.lma-verify/
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*
+
+# Local diagnostics and outputs
+/demo/diagnostics/
+*.log
+*.log.*
+/logs/
+/out/
+/output/
+/outputs/
+/tmp/
+/temp/
+/verification/
+*.tmp
+*.bak
+
+# Local downloads and model caches
+.cache/
+.huggingface/
+/resources/
+/nltk_data/
+/benepar_data/
+/models/
+/weights/
+/checkpoints/
+/LanguageTool-*/
+*.safetensors
+*.ckpt
+pytorch_model*.bin
+model-*.bin
+benepar_model.bin
+
+# Participant responses remain local pending distribution permission
+/experiments/RQ4/human_assistance/participant_responses.xlsx

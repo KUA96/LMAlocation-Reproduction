@@ -1,0 +1,12 @@
+{
+  "port": 8765,
+  "live_enabled": true,
+  "max_requirement_chars": 2000,
+  "budget_usd": "0.10",
+  "agent_output_limit": 8192,
+  "rates_usd_per_million": {
+    "input": "0.30",
+    "cached": "0.006",
+    "output": "1.20"
+  }
+}

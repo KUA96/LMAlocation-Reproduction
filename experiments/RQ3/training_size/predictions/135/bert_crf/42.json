@@ -1,0 +1,1626 @@
+[
+  {
+    "sample_id": "language_error_001",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "language_error"
+      },
+      {
+        "char_start": 16,
+        "char_end": 21,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_009",
+    "predicted_spans": [
+      {
+        "char_start": 122,
+        "char_end": 126,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_011",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_012",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_014",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_019",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 2,
+        "predicted_type": "language_error"
+      },
+      {
+        "char_start": 16,
+        "char_end": 19,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_020",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_030",
+    "predicted_spans": [
+      {
+        "char_start": 11,
+        "char_end": 15,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_039",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_045",
+    "predicted_spans": [
+      {
+        "char_start": 16,
+        "char_end": 20,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_068",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_075",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_001",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_003",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_004",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_005",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "lexical"
+      },
+      {
+        "char_start": 15,
+        "char_end": 16,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_009",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_010",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_013",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_015",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_016",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_020",
+    "predicted_spans": [
+      {
+        "char_start": 28,
+        "char_end": 31,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_022",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_026",
+    "predicted_spans": [
+      {
+        "char_start": 31,
+        "char_end": 36,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_034",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_036",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_041",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_043",
+    "predicted_spans": [
+      {
+        "char_start": 41,
+        "char_end": 48,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_047",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_056",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "lexical"
+      },
+      {
+        "char_start": 33,
+        "char_end": 34,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_087",
+    "predicted_spans": [
+      {
+        "char_start": 37,
+        "char_end": 41,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_092",
+    "predicted_spans": [
+      {
+        "char_start": 35,
+        "char_end": 39,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_006",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "pragmatic_011",
+    "predicted_spans": [
+      {
+        "char_start": 69,
+        "char_end": 71,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_013",
+    "predicted_spans": [
+      {
+        "char_start": 46,
+        "char_end": 49,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_015",
+    "predicted_spans": [
+      {
+        "char_start": 26,
+        "char_end": 31,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_024",
+    "predicted_spans": [
+      {
+        "char_start": 63,
+        "char_end": 65,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_038",
+    "predicted_spans": [
+      {
+        "char_start": 63,
+        "char_end": 68,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_042",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "pragmatic_048",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "semantic_012",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "semantic_023",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 24,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 75,
+        "char_end": 80,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_026",
+    "predicted_spans": [
+      {
+        "char_start": 20,
+        "char_end": 24,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 125,
+        "char_end": 126,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_036",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_043",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 13,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_049",
+    "predicted_spans": [
+      {
+        "char_start": 8,
+        "char_end": 12,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_050",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 15,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_088",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 15,
+        "char_end": 16,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_112",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 11,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 22,
+        "char_end": 26,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_113",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 15,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_120",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 12,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 19,
+        "char_end": 23,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_126",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 9,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 18,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_127",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 13,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_137",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 16,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_138",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 11,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 22,
+        "char_end": 27,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_139",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 11,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 22,
+        "char_end": 33,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_148",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 19,
+        "char_end": 20,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_157",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 21,
+        "char_end": 31,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_158",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 21,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_166",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 20,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_190",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 14,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 31,
+        "char_end": 35,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_196",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 20,
+        "char_end": 21,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_202",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 14,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 36,
+        "char_end": 40,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_207",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 13,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_218",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 17,
+        "char_end": 20,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_224",
+    "predicted_spans": [
+      {
+        "char_start": 3,
+        "char_end": 9,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 15,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_236",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 16,
+        "char_end": 20,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_243",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 19,
+        "char_end": 23,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_252",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 2,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_254",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "semantic_256",
+    "predicted_spans": [
+      {
+        "char_start": 11,
+        "char_end": 20,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_258",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 21,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_270",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 27,
+        "char_end": 30,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_274",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 22,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_282",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 32,
+        "char_end": 36,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_286",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 20,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_287",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 18,
+        "char_end": 22,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_290",
+    "predicted_spans": [
+      {
+        "char_start": 16,
+        "char_end": 26,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_295",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 24,
+        "char_end": 28,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_301",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 20,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 30,
+        "char_end": 35,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_310",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 7,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 32,
+        "char_end": 37,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_313",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 34,
+        "char_end": 38,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_317",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 28,
+        "char_end": 33,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_324",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 25,
+        "char_end": 28,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_346",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 7,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 26,
+        "char_end": 31,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_350",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 17,
+        "char_end": 21,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_352",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 2,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 17,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_005",
+    "predicted_spans": [
+      {
+        "char_start": 36,
+        "char_end": 39,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_017",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 3,
+        "predicted_type": "syntactic"
+      },
+      {
+        "char_start": 93,
+        "char_end": 106,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_026",
+    "predicted_spans": [
+      {
+        "char_start": 38,
+        "char_end": 45,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_029",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_031",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_040",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_044",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_064",
+    "predicted_spans": [
+      {
+        "char_start": 46,
+        "char_end": 57,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_069",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_070",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntax_017",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 16,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_019",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 18,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_021",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 17,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_022",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 24,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_035",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 21,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_040",
+    "predicted_spans": [
+      {
+        "char_start": 13,
+        "char_end": 25,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_049",
+    "predicted_spans": [
+      {
+        "char_start": 13,
+        "char_end": 25,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_051",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 22,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_053",
+    "predicted_spans": [
+      {
+        "char_start": 10,
+        "char_end": 22,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_055",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 25,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_064",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 18,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_044",
+    "predicted_spans": [
+      {
+        "char_start": 17,
+        "char_end": 21,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_059",
+    "predicted_spans": [
+      {
+        "char_start": 16,
+        "char_end": 22,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "lexical_042",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_058",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_060",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_099",
+    "predicted_spans": [
+      {
+        "char_start": 37,
+        "char_end": 42,
+        "predicted_type": "lexical"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_057",
+    "predicted_spans": [
+      {
+        "char_start": 54,
+        "char_end": 58,
+        "predicted_type": "pragmatic"
+      },
+      {
+        "char_start": 63,
+        "char_end": 67,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_016",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "semantic_048",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 11,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 17,
+        "char_end": 21,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_107",
+    "predicted_spans": [
+      {
+        "char_start": 14,
+        "char_end": 19,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 31,
+        "char_end": 32,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_136",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 12,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 23,
+        "char_end": 27,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_283",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 29,
+        "char_end": 32,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_297",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 25,
+        "char_end": 29,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_309",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 7,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 26,
+        "char_end": 29,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_328",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 30,
+        "char_end": 34,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_021",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 13,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_002",
+    "predicted_spans": [
+      {
+        "char_start": 6,
+        "char_end": 14,
+        "predicted_type": "syntax"
+      },
+      {
+        "char_start": 31,
+        "char_end": 42,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_024",
+    "predicted_spans": [
+      {
+        "char_start": 20,
+        "char_end": 32,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_077",
+    "predicted_spans": [
+      {
+        "char_start": 24,
+        "char_end": 32,
+        "predicted_type": "syntax"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_021",
+    "predicted_spans": [
+      {
+        "char_start": 12,
+        "char_end": 19,
+        "predicted_type": "language_error"
+      }
+    ]
+  },
+  {
+    "sample_id": "language_error_035",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "language_error_051",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_012",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_049",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "lexical_061",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "pragmatic_014",
+    "predicted_spans": [
+      {
+        "char_start": 65,
+        "char_end": 68,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "pragmatic_016",
+    "predicted_spans": [
+      {
+        "char_start": 192,
+        "char_end": 196,
+        "predicted_type": "pragmatic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_014",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "semantic_020",
+    "predicted_spans": [
+      {
+        "char_start": 64,
+        "char_end": 65,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 90,
+        "char_end": 94,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 152,
+        "char_end": 154,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_021",
+    "predicted_spans": [
+      {
+        "char_start": 21,
+        "char_end": 25,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_029",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 14,
+        "char_end": 15,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_142",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 7,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 20,
+        "char_end": 27,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_149",
+    "predicted_spans": [
+      {
+        "char_start": 2,
+        "char_end": 8,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 19,
+        "char_end": 23,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_167",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 20,
+        "char_end": 29,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_198",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 18,
+        "char_end": 29,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 35,
+        "char_end": 36,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_245",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 21,
+        "char_end": 22,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_247",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 5,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 21,
+        "char_end": 22,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_257",
+    "predicted_spans": [
+      {
+        "char_start": 9,
+        "char_end": 19,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_284",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 1,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 29,
+        "char_end": 32,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_314",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 36,
+        "char_end": 39,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "semantic_327",
+    "predicted_spans": [
+      {
+        "char_start": 0,
+        "char_end": 4,
+        "predicted_type": "semantic"
+      },
+      {
+        "char_start": 19,
+        "char_end": 24,
+        "predicted_type": "semantic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_028",
+    "predicted_spans": []
+  },
+  {
+    "sample_id": "syntactic_033",
+    "predicted_spans": [
+      {
+        "char_start": 41,
+        "char_end": 45,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_048",
+    "predicted_spans": [
+      {
+        "char_start": 41,
+        "char_end": 59,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntactic_052",
+    "predicted_spans": [
+      {
+        "char_start": 28,
+        "char_end": 46,
+        "predicted_type": "syntactic"
+      }
+    ]
+  },
+  {
+    "sample_id": "syntax_042",
+    "predicted_spans": [
+      {
+        "char_start": 11,
+        "char_end": 18,
+        "predicted_type": "syntax"
+      }
+    ]
+  }
+]

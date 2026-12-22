@@ -1,0 +1,24 @@
+{
+  "run1": {
+    "workers": 3,
+    "historical_response_cache": true,
+    "automatic_retries": 0,
+    "reject_finish_reason_other_than_stop": true
+  },
+  "run2": {
+    "workers": 3,
+    "historical_response_cache": false,
+    "pre_send_retry_max": 3,
+    "late_pre_send_passes": 1,
+    "output_at_cap_is_truncated": true,
+    "shared_run2_run3_budget_usd": 2
+  },
+  "run3": {
+    "workers": 3,
+    "historical_response_cache": false,
+    "pre_send_retry_max": 3,
+    "late_pre_send_passes": 1,
+    "output_at_cap_is_truncated": true,
+    "shared_run2_run3_budget_usd": 2
+  }
+}

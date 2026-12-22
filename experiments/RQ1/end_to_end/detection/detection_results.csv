@@ -1,0 +1,155 @@
+语句ID,原始语句,预测类型
+language_error_001,Every light has their switch.,lexical
+language_error_009,It assumed that for image call-up via a native client application installed on the Office PC there is the need to install some imaging components on the Office PC (primarily parts of the OEM application).,language_error
+language_error_011,"The designer is asked to make the logo ""more better"", not specifying in what way it should be improved, color, shape, or size.",pragmatic
+language_error_012,"The editor needs to correct the ""grammer errors"", misspelling ""grammar"" and not listing the errors.",language_error
+language_error_014,The System shall be easy as possible.,language_error
+language_error_019,No fish survive all water condition.,syntax
+language_error_020,The system process user requests quickly.,lexical
+language_error_021,The manager approve the budget last week.,
+language_error_030,The system save the data automatic. ,language_error
+language_error_035,The system notify the user quick. ,
+language_error_039,The system displays the user clear.,language_error
+language_error_044,The manager will role out the new plan.,language_error
+language_error_045,The system must here the user’s command. ,language_error
+language_error_051,The system will beet the performance target. ,language_error
+language_error_059,The system will weight for the user’s response.,language_error
+language_error_068,The manager will effect the new policy.  ,
+language_error_075,The system will affect the user’s experiences.,language_error
+lexical_001,The vending machine offers refreshing drinks.,
+lexical_003,"When the user presses the L - and R - button simultaneously, the alarm is turned off.",language_error
+lexical_004,The system should display a "bank" on the user interface.,lexical
+lexical_005,I always drink a type of bank in the morning.,lexical
+lexical_009,The system should display a "bank" on the user interface.,lexical
+lexical_010,The system should display a "book" on the user interface.,lexical
+lexical_012,Please ensure the ‘spring’ is loaded correctly.,lexical
+lexical_013,I deposited money in the vault.,lexical
+lexical_015,"For up to 12 aircraft, the small display format shall be used. Otherwise, the large display format shall be used.",
+lexical_016,The feathers are light.,lexical
+lexical_020,The worker needs to fix the bat.,lexical
+lexical_022,Every driver should watch for the right.,lexical
+lexical_026,Each reader should look up the crane.,lexical
+lexical_034,Each writer must use a pen.,
+lexical_036,Each gamer played with a chip.,lexical
+lexical_041,The painter colored the trunk.,lexical
+lexical_042,The cook prepared a dish with sage.,lexical
+lexical_043,Each reader should understand the text's current.,language_error
+lexical_047,The hunter tracked a buck.,lexical
+lexical_049,The gardener watered a plot.,lexical
+lexical_056,Every artist in the gallery uses a medium.,lexical
+lexical_058,Each artist in the gallery has a style.,
+lexical_060,Each artist has a style of painting.,lexical
+lexical_061,Each writer uses a writing style.,lexical
+lexical_087,The manager will present the staff’s seal. ,lexical
+lexical_092,The system must display the user’s wave. ,lexical
+lexical_099,The manager will present the staff’s chest. ,lexical
+pragmatic_006,It assumed that for image call-up via a native client application installed on the Office PC there is the need to install some imaging components on the Office PC (primarily parts of the OEM application).,pragmatic
+pragmatic_011,"Communication functions require the internet protocol version 6, and it will follow HTTPS.",lexical
+pragmatic_013,Each sensed data item will be qualified as to its certitude during the acquisition process.,
+pragmatic_014,Sensed data input to the tool shall be validated with respect to its expected range of values.,pragmatic
+pragmatic_015,"The faults identified and their causes and sources, shall be saved to permanent storage for subsequent analysis.",pragmatic
+pragmatic_016,"The tool shall monitor the unit under diagnosis, either in real time or batch mode, for an indefinite period of time or until input data are no longer available, and log diagnostic results as they are determined.",pragmatic
+pragmatic_024,"The third window in the hierarchy is the subsystems window and it can only be displayed by a user selection on the main window.	",syntactic
+pragmatic_038,The QChS shall be able to use historical environmental data in their quality checking algorithms.,pragmatic
+pragmatic_042,"The SS shall record when it initiates actions.	",syntactic
+pragmatic_048,It shall be possible to perform a “dry-run migration”.,pragmatic
+pragmatic_057,The SIM cards shall be fixed into the radio such that they can only be removed by the use of a tool.,pragmatic
+semantic_012,I said he thought secret users may write secret data.,semantic
+semantic_014,The system monitors the pressure and sends the safety injection signal when the pressurizer’s pressure falls below a ‘low’ threshold.,semantic
+semantic_016,"When the user pulls the paper strip, the cyber chicken is born.... After its first night, the cyber chicken becomes a Marutchi.... After 2 days, the cyber chicken becomes a Tamatchi (friendly teen).",semantic
+semantic_020,"You may also store or install a copy of the SOFTWARE PRODUCT on a storage device,... used only to RUN the SOFTWARE PRODUCT on your other COMPUTERS over an internal network;....",semantic
+semantic_021,Warranty service can only be obtained by presenting the appliance to one of the following authorized warranty service outlets....,
+semantic_023,"A married couple filing a joint return can contribute up to $2,000 each to their IRAs, even if one spouse had little or no income.",semantic
+semantic_026,"Generally, you will only need to report the sale of your home if your gain is more than $250,000 ($500,000 if married filing a joint return).",semantic
+semantic_029,I didn't feed a dog.,semantic
+semantic_036,I didn't like all the books on sale.,semantic
+semantic_043,I didn't win five games of tennis on Saturday.,lexical
+semantic_048,I sometimes like most songs on Mario's playlist.,semantic
+semantic_049,I liked most songs on Mario's playlist.,
+semantic_050,I consulted two dentists.,semantic
+semantic_088,I always carry a bag when I travel.,semantic
+semantic_107,I played with three dogs after a heavy charge.,lexical
+semantic_112,I generally play with four cats.,
+semantic_113,I always read a book before bed.,semantic
+semantic_120,I frequently watch some movies on Netflix.,semantic
+semantic_126,I usually buy some groceries from the market.,semantic
+semantic_127,I bought some groceries from the market.,semantic
+semantic_136,I frequently swim with most of my friends.,semantic
+semantic_137,I swam with most of my friends.,
+semantic_138,I generally work with three colleagues.,semantic
+semantic_139,I generally work with these three colleagues.,pragmatic
+semantic_142,I often travel with several friends.,semantic
+semantic_148,I always listen to a podcast during my commute.,
+semantic_149,I always listen to this podcast during my commute.,pragmatic
+semantic_157,Most athletes follow a specific diet.,semantic
+semantic_158,Most athletes follow this specific diet.,pragmatic
+semantic_166,Some teachers teach a few subjects.,semantic
+semantic_167,Some teachers teach these few subjects.,semantic
+semantic_190,You find every bird species in most parks.,semantic
+semantic_196,Some gardeners grow a kind of plant.,semantic
+semantic_198,Most supermarkets exclusively sell a brand of cereal.,semantic
+semantic_202,You find every Harry Potter book in most bookstores.,semantic
+semantic_207,I didn't hit most targets at the shooting range.,semantic
+semantic_218,I didn't support all the policies of the government.,semantic
+semantic_224,He didn't find an issue with the system.,semantic
+semantic_236,I didn't finish four projects this week.,semantic
+semantic_243,Every student read some books.,semantic
+semantic_245,Every woman squeezed a man.,semantic
+semantic_247,Every woman squeezed a man.,semantic
+semantic_252,No tree grows six branches.,semantic
+semantic_254,The committee must include at least one representative from each department.,
+semantic_256,One cookie is placed in each jar.,semantic
+semantic_257,One book is allowed for each student.,semantic
+semantic_258,One dessert is served to each guest.,semantic
+semantic_270,A police station exists in all towns nowadays.,semantic
+semantic_274,A mailman delivers to all houses on the street.,semantic
+semantic_282,A vending machine is present on each floor of the mall.,
+semantic_283,A unique code is assigned to all employees.,semantic
+semantic_284,A unique password is set for all accounts.,semantic
+semantic_286,A book is placed on every shelf in the library.,semantic
+semantic_287,A doctor will see each patient today.,semantic
+semantic_290,A cup of coffee is offered to each guest at the party.,semantic
+semantic_295,A printer is present in each department of the company.,semantic
+semantic_297,A different book is read each month.,semantic
+semantic_301,There is a different plant in every window.,semantic
+semantic_309,Several factors influence all business decisions.,semantic
+semantic_310,Several challenges are faced in every project.,semantic
+semantic_313,A few ingredients are included in each recipe.,semantic
+semantic_314,Some opportunities are available in any career.,semantic
+semantic_317,A few key players influence every game.,semantic
+semantic_324,Some plants are found in all gardens.,semantic
+semantic_327,Some cars are sold every month.,semantic
+semantic_328,A few ingredients are used in each recipe.,semantic
+semantic_346,Several factors determine every election result.,semantic
+semantic_350,A few songs from each album became hits.,semantic
+semantic_352,No chef cooks all the dishes.,semantic
+syntactic_005,"The life-cycle model shall comprise all stages including design, implementation as well as operation stage and decommissioning.",syntactic
+syntactic_017,All safety functions shall be evaluated for the safety significance of blocking the function with a bypass feature.,syntactic
+syntactic_021,Perot knows a richer man than Trump.,syntactic
+syntactic_026,It illustrates concepts with examples clearly.,pragmatic
+syntactic_028,"For group applications, list co - applicants, their personal identification number, their organization, and the time (in hours per month) they will devote to the proposed research or to the use of the equipment or facility.",semantic
+syntactic_029,The system allows employees with badges to access cars.,syntactic
+syntactic_031,I drink tea in the morning at the table regularly.,syntactic
+syntactic_033,I saw the man with the telescope cooking some dishes for dinner.,syntactic
+syntactic_040,The chicken is ready to eat.,syntactic
+syntactic_044,The chicken is ready to eat.,syntax
+syntactic_048,The woman bought the dress for the party with a credit card.,syntactic
+syntactic_052,The officer watched the spy with the telescope.,syntactic
+syntactic_064,The gardener watered the plants in the garden with a hose.,syntactic
+syntactic_069,Products will be launched in quarters in the market aggressively.,lexical
+syntactic_070,Seatbelts are in vehicles in the factory securely.,syntactic
+syntax_002,A hat was worn and an umbrella was carried when it was sunny.,syntax
+syntax_017,One book is lent to each member in the library.,semantic
+syntax_019,One book is placed on each shelf in the library.,syntax
+syntax_021,One flag is flown on each building.,syntax
+syntax_022,Two players are assigned to each team.,
+syntax_024,Two slices of bread are included in each sandwich.,syntax
+syntax_035,One dessert is served to each guest.,syntax
+syntax_040,Four players are assigned to each team.,
+syntax_042,One ticket is sold to each person.,syntax
+syntax_049,Four players are assigned to each team.,
+syntax_051,Three songs are played.,syntax
+syntax_053,Two books are arranged on each shelf.,semantic
+syntax_055,Three songs are performed.,syntax
+syntax_064,One bird is placed per cage.,syntax
+syntax_077,To all attendees a gift is given.,syntax

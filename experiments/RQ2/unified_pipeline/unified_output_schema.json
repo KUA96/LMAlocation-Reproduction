@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "required": [
+    "sample_id",
+    "category",
+    "requirement",
+    "spans",
+    "explanation",
+    "readings",
+    "cause",
+    "status"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requirement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cause": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "lexical",
+        "syntactic",
+        "semantic",
+        "pragmatic",
+        "syntax",
+        "language_error"
+      ]
+    },
+    "spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "start",
+          "end"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "readings": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "empty"
+      ]
+    }
+  },
+  "description": "Local response contract. Runtime additionally validates identity echoes, half-open source recut, ordering, and status/array agreement."
+}

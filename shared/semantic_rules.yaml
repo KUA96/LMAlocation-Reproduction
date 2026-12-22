@@ -1,0 +1,17 @@
+{
+ "universal": ["all","every","each","most"],
+ "existential": ["some","a","an"],
+ "free_choice": ["any"],
+ "negative_quantifier": ["no","none","nothing","nobody","neither"],
+ "quantity": ["two","three","several","many","few"],
+ "definite_reference": ["the"],
+ "negation": ["not","never","n't","n’t"],
+ "exclusive": ["only","exclusively"],
+ "frequency": ["always","often","sometimes","usually","daily"],
+ "conditional": ["if","unless"],
+ "coordination": ["and","or"],
+ "comparison": ["more","less"],
+ "multiword_quantity": ["a unique","a few","at least","at most"],
+ "multiword_negation": ["no longer"],
+ "multiword_comparison": ["more than","rather than"]
+}

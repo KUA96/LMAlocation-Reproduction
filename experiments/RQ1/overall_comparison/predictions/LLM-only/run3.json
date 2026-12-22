@@ -1,0 +1,1476 @@
+[
+ {
+  "sample_id": "language_error_001",
+  "predicted_spans": [
+   {
+    "char_start": 16,
+    "char_end": 21,
+    "text": "their",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_009",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 10,
+    "text": "It assumed",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_011",
+  "predicted_spans": [
+   {
+    "char_start": 40,
+    "char_end": 51,
+    "text": "more better",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_012",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "language_error_014",
+  "predicted_spans": [
+   {
+    "char_start": 20,
+    "char_end": 36,
+    "text": "easy as possible",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_019",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "language_error_020",
+  "predicted_spans": [
+   {
+    "char_start": 11,
+    "char_end": 18,
+    "text": "process",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_030",
+  "predicted_spans": [
+   {
+    "char_start": 11,
+    "char_end": 15,
+    "text": "save",
+    "predicted_type": "language_error"
+   },
+   {
+    "char_start": 25,
+    "char_end": 34,
+    "text": "automatic",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_039",
+  "predicted_spans": [
+   {
+    "char_start": 11,
+    "char_end": 34,
+    "text": "displays the user clear",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_045",
+  "predicted_spans": [
+   {
+    "char_start": 16,
+    "char_end": 20,
+    "text": "here",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_068",
+  "predicted_spans": [
+   {
+    "char_start": 17,
+    "char_end": 23,
+    "text": "effect",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_075",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "lexical_001",
+  "predicted_spans": [
+   {
+    "char_start": 27,
+    "char_end": 37,
+    "text": "refreshing",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_003",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "lexical_004",
+  "predicted_spans": [
+   {
+    "char_start": 29,
+    "char_end": 33,
+    "text": "bank",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_005",
+  "predicted_spans": [
+   {
+    "char_start": 25,
+    "char_end": 29,
+    "text": "bank",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_009",
+  "predicted_spans": [
+   {
+    "char_start": 29,
+    "char_end": 33,
+    "text": "bank",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_010",
+  "predicted_spans": [
+   {
+    "char_start": 29,
+    "char_end": 33,
+    "text": "book",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_013",
+  "predicted_spans": [
+   {
+    "char_start": 25,
+    "char_end": 30,
+    "text": "vault",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_015",
+  "predicted_spans": [
+   {
+    "char_start": 4,
+    "char_end": 9,
+    "text": "up to",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_016",
+  "predicted_spans": [
+   {
+    "char_start": 17,
+    "char_end": 22,
+    "text": "light",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_020",
+  "predicted_spans": [
+   {
+    "char_start": 20,
+    "char_end": 23,
+    "text": "fix",
+    "predicted_type": "lexical"
+   },
+   {
+    "char_start": 28,
+    "char_end": 31,
+    "text": "bat",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_022",
+  "predicted_spans": [
+   {
+    "char_start": 34,
+    "char_end": 39,
+    "text": "right",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_026",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "lexical_034",
+  "predicted_spans": [
+   {
+    "char_start": 23,
+    "char_end": 26,
+    "text": "pen",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_036",
+  "predicted_spans": [
+   {
+    "char_start": 25,
+    "char_end": 29,
+    "text": "chip",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_041",
+  "predicted_spans": [
+   {
+    "char_start": 24,
+    "char_end": 29,
+    "text": "trunk",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_043",
+  "predicted_spans": [
+   {
+    "char_start": 41,
+    "char_end": 48,
+    "text": "current",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_047",
+  "predicted_spans": [
+   {
+    "char_start": 21,
+    "char_end": 25,
+    "text": "buck",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_056",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "lexical_087",
+  "predicted_spans": [
+   {
+    "char_start": 17,
+    "char_end": 24,
+    "text": "present",
+    "predicted_type": "lexical"
+   },
+   {
+    "char_start": 29,
+    "char_end": 36,
+    "text": "staff’s",
+    "predicted_type": "lexical"
+   },
+   {
+    "char_start": 37,
+    "char_end": 41,
+    "text": "seal",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_092",
+  "predicted_spans": [
+   {
+    "char_start": 35,
+    "char_end": 39,
+    "text": "wave",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "pragmatic_006",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_011",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_013",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_015",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_024",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_038",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_042",
+  "predicted_spans": [
+   {
+    "char_start": 20,
+    "char_end": 24,
+    "text": "when",
+    "predicted_type": "pragmatic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "pragmatic_048",
+  "predicted_spans": [
+   {
+    "char_start": 12,
+    "char_end": 20,
+    "text": "possible",
+    "predicted_type": "pragmatic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_012",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_023",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_026",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_036",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 17,
+    "text": "didn't like all",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_043",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_049",
+  "predicted_spans": [
+   {
+    "char_start": 8,
+    "char_end": 12,
+    "text": "most",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_050",
+  "predicted_spans": [
+   {
+    "char_start": 12,
+    "char_end": 24,
+    "text": "two dentists",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_088",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_112",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 11,
+    "text": "generally",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 12,
+    "char_end": 21,
+    "text": "play with",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_113",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_120",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_126",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_127",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_137",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_138",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_139",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_148",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_157",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_158",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_166",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_190",
+  "predicted_spans": [
+   {
+    "char_start": 9,
+    "char_end": 14,
+    "text": "every",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 31,
+    "char_end": 35,
+    "text": "most",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_196",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_202",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_207",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_218",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 20,
+    "text": "didn't support all",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_224",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_236",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 20,
+    "text": "didn't finish four",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_243",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 5,
+    "text": "Every",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 19,
+    "char_end": 23,
+    "text": "some",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_252",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_254",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_256",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 10,
+    "text": "One cookie",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 24,
+    "char_end": 32,
+    "text": "each jar",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_258",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 11,
+    "text": "One dessert",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 25,
+    "char_end": 35,
+    "text": "each guest",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_270",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_274",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_282",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 17,
+    "text": "A vending machine",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 32,
+    "char_end": 42,
+    "text": "each floor",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_286",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 6,
+    "text": "A book",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 20,
+    "char_end": 31,
+    "text": "every shelf",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_287",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 8,
+    "text": "A doctor",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 18,
+    "char_end": 30,
+    "text": "each patient",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_290",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_295",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 9,
+    "text": "A printer",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 24,
+    "char_end": 39,
+    "text": "each department",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_301",
+  "predicted_spans": [
+   {
+    "char_start": 11,
+    "char_end": 20,
+    "text": "different",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_310",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 7,
+    "text": "Several",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_313",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 5,
+    "text": "A few",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_317",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_324",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 4,
+    "text": "Some",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 25,
+    "char_end": 28,
+    "text": "all",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_346",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_350",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 5,
+    "text": "A few",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_352",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 7,
+    "text": "No chef",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 14,
+    "char_end": 28,
+    "text": "all the dishes",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_005",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_017",
+  "predicted_spans": [
+   {
+    "char_start": 93,
+    "char_end": 114,
+    "text": "with a bypass feature",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_026",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_029",
+  "predicted_spans": [
+   {
+    "char_start": 28,
+    "char_end": 39,
+    "text": "with badges",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_031",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_040",
+  "predicted_spans": [
+   {
+    "char_start": 21,
+    "char_end": 27,
+    "text": "to eat",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_044",
+  "predicted_spans": [
+   {
+    "char_start": 15,
+    "char_end": 27,
+    "text": "ready to eat",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_064",
+  "predicted_spans": [
+   {
+    "char_start": 32,
+    "char_end": 45,
+    "text": "in the garden",
+    "predicted_type": "syntactic"
+   },
+   {
+    "char_start": 46,
+    "char_end": 57,
+    "text": "with a hose",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_069",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_070",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_017",
+  "predicted_spans": [
+   {
+    "char_start": 32,
+    "char_end": 46,
+    "text": "in the library",
+    "predicted_type": "syntax"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_019",
+  "predicted_spans": [
+   {
+    "char_start": 33,
+    "char_end": 47,
+    "text": "in the library",
+    "predicted_type": "syntax"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_021",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_022",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_035",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_040",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_049",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_051",
+  "predicted_spans": [],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_053",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 9,
+    "text": "Two books",
+    "predicted_type": "syntax"
+   },
+   {
+    "char_start": 26,
+    "char_end": 36,
+    "text": "each shelf",
+    "predicted_type": "syntax"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_055",
+  "predicted_spans": [],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_064",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "language_error_044",
+  "predicted_spans": [
+   {
+    "char_start": 17,
+    "char_end": 25,
+    "text": "role out",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_059",
+  "predicted_spans": [
+   {
+    "char_start": 16,
+    "char_end": 26,
+    "text": "weight for",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_042",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "lexical_058",
+  "predicted_spans": [
+   {
+    "char_start": 33,
+    "char_end": 38,
+    "text": "style",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_060",
+  "predicted_spans": [
+   {
+    "char_start": 27,
+    "char_end": 35,
+    "text": "painting",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_099",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_057",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_016",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_048",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 11,
+    "text": "sometimes",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 17,
+    "char_end": 21,
+    "text": "most",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_107",
+  "predicted_spans": [
+   {
+    "char_start": 39,
+    "char_end": 45,
+    "text": "charge",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_136",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 12,
+    "text": "frequently",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 23,
+    "char_end": 27,
+    "text": "most",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_283",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_297",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 11,
+    "text": "different",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_309",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_328",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 5,
+    "text": "A few",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_021",
+  "predicted_spans": [
+   {
+    "char_start": 25,
+    "char_end": 35,
+    "text": "than Trump",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_002",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_024",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntax_077",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "language_error_021",
+  "predicted_spans": [
+   {
+    "char_start": 12,
+    "char_end": 19,
+    "text": "approve",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "language_error_035",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "language_error_051",
+  "predicted_spans": [
+   {
+    "char_start": 16,
+    "char_end": 20,
+    "text": "beet",
+    "predicted_type": "language_error"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_012",
+  "predicted_spans": [
+   {
+    "char_start": 19,
+    "char_end": 25,
+    "text": "spring",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_049",
+  "predicted_spans": [
+   {
+    "char_start": 23,
+    "char_end": 27,
+    "text": "plot",
+    "predicted_type": "lexical"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "lexical_061",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "pragmatic_014",
+  "predicted_spans": [
+   {
+    "char_start": 69,
+    "char_end": 77,
+    "text": "expected",
+    "predicted_type": "pragmatic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "pragmatic_016",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_014",
+  "predicted_spans": [
+   {
+    "char_start": 117,
+    "char_end": 132,
+    "text": "‘low’ threshold",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_020",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_021",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_029",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 19,
+    "text": "didn't feed a dog",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_142",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 7,
+    "text": "often",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 20,
+    "char_end": 27,
+    "text": "several",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_149",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_167",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_198",
+  "predicted_spans": [
+   {
+    "char_start": 18,
+    "char_end": 29,
+    "text": "exclusively",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_245",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 11,
+    "text": "Every woman",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 21,
+    "char_end": 26,
+    "text": "a man",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_247",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 11,
+    "text": "Every woman",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 21,
+    "char_end": 26,
+    "text": "a man",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_257",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_284",
+  "predicted_spans": [
+   {
+    "char_start": 2,
+    "char_end": 17,
+    "text": "unique password",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 29,
+    "char_end": 41,
+    "text": "all accounts",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "semantic_314",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "semantic_327",
+  "predicted_spans": [
+   {
+    "char_start": 0,
+    "char_end": 4,
+    "text": "Some",
+    "predicted_type": "semantic"
+   },
+   {
+    "char_start": 19,
+    "char_end": 24,
+    "text": "every",
+    "predicted_type": "semantic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntactic_028",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_033",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_048",
+  "predicted_spans": [],
+  "status": "failed"
+ },
+ {
+  "sample_id": "syntactic_052",
+  "predicted_spans": [
+   {
+    "char_start": 28,
+    "char_end": 46,
+    "text": "with the telescope",
+    "predicted_type": "syntactic"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "sample_id": "syntax_042",
+  "predicted_spans": [],
+  "status": "failed"
+ }
+]

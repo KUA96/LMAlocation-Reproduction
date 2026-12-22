@@ -1,0 +1,330 @@
+{
+  "$defs": {
+    "CandidateReview": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "versions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Versions",
+          "type": "array"
+        },
+        "coverage": {
+          "items": {
+            "$ref": "#/$defs/P"
+          },
+          "title": "Coverage",
+          "type": "array"
+        },
+        "distinctions": {
+          "items": {
+            "$ref": "#/$defs/D"
+          },
+          "title": "Distinctions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "versions",
+        "coverage",
+        "distinctions"
+      ],
+      "title": "CandidateReview",
+      "type": "object"
+    },
+    "D": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "Supported",
+            "Contradicted",
+            "Unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status",
+        "evidence",
+        "reason",
+        "ids"
+      ],
+      "title": "D",
+      "type": "object"
+    },
+    "P": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "Supported",
+            "Contradicted",
+            "Unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "evidence",
+        "reason",
+        "id"
+      ],
+      "title": "P",
+      "type": "object"
+    },
+    "Revision": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "source_version": {
+          "title": "Source Version",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "text",
+        "source_version",
+        "version",
+        "reason",
+        "evidence"
+      ],
+      "title": "Revision",
+      "type": "object"
+    },
+    "VersionedD": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "Supported",
+            "Contradicted",
+            "Unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ids",
+          "type": "array"
+        },
+        "versions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Versions",
+          "type": "array"
+        }
+      },
+      "required": [
+        "status",
+        "evidence",
+        "reason",
+        "ids",
+        "versions"
+      ],
+      "title": "VersionedD",
+      "type": "object"
+    },
+    "VersionedP": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "Supported",
+            "Contradicted",
+            "Unknown"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "evidence",
+        "reason",
+        "id",
+        "version"
+      ],
+      "title": "VersionedP",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "request_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Request Id"
+    },
+    "sample_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sample Id"
+    },
+    "initial_p": {
+      "items": {
+        "$ref": "#/$defs/P"
+      },
+      "title": "Initial P",
+      "type": "array"
+    },
+    "initial_d": {
+      "items": {
+        "$ref": "#/$defs/D"
+      },
+      "title": "Initial D",
+      "type": "array"
+    },
+    "revisions": {
+      "items": {
+        "$ref": "#/$defs/Revision"
+      },
+      "title": "Revisions",
+      "type": "array"
+    },
+    "recheck_p": {
+      "items": {
+        "$ref": "#/$defs/VersionedP"
+      },
+      "title": "Recheck P",
+      "type": "array"
+    },
+    "recheck_d": {
+      "items": {
+        "$ref": "#/$defs/VersionedD"
+      },
+      "title": "Recheck D",
+      "type": "array"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/CandidateReview"
+      },
+      "title": "Candidates",
+      "type": "array"
+    }
+  },
+  "required": [
+    "initial_p",
+    "initial_d",
+    "revisions",
+    "recheck_p",
+    "recheck_d",
+    "candidates"
+  ],
+  "title": "JointResponse",
+  "type": "object"
+}

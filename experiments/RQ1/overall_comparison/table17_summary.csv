@@ -1,0 +1,7 @@
+﻿方法,Hit-F1 mean (%),Hit-F1 sample SD (%),Exact Span F1 mean (%),Exact Span F1 sample SD (%),Sample EM mean (%),Sample EM sample SD (%),预测覆盖率 mean (%),预测覆盖率 sample SD (%)
+Rule-only,70.55,,67.64,,39.61,,66.23,
+BERT-CRF,89.88,0.60,87.37,0.81,79.00,0.99,90.91,0.00
+RoBERTa-CRF,89.35,1.42,87.14,1.23,76.84,1.87,89.61,3.62
+SpanBERT,79.06,14.15,76.06,15.09,59.31,22.70,83.55,4.32
+LLM-only,48.78,5.53,34.30,2.02,23.16,2.70,47.19,7.69
+LMAlocation,93.30,1.27,90.19,2.66,85.06,3.62,98.48,0.75

@@ -1,0 +1,159 @@
+{
+  "versions": {
+    "m123": "4.0.0-test154.1",
+    "evaluation": "2.0.0",
+    "demo": "demo-1.2.3",
+    "pipeline_route": "v4_only"
+  },
+  "environment": {
+    "validated_python": "3.11.18",
+    "dependency_files": [
+      "requirements.txt",
+      "environment.yml"
+    ],
+    "agentscope_source": "PycharmProjects/agentscope/agentscope-0.1.2.dev0-py3-none-any.whl",
+    "agentscope_version": "0.1.2.dev0",
+    "spacy_model": "en_core_web_sm 3.8.0",
+    "constituency_model": "benepar_en3",
+    "nltk_data_environment": "LMA_NLTK_DATA",
+    "demo_key_environment": "LMA_API_KEY",
+    "demo_live_switch": "LMA_DEMO_ENABLE_LIVE",
+    "language_error_optional": "Java 17 on PATH and LanguageTool 6.4 directory via LTP_JAR_DIR_PATH",
+    "credential_source": "LMA_API_KEY process environment; .env.example is a template and is not loaded",
+    "resources": "Install en_core_web_sm 3.8.0 separately; set LMA_NLTK_DATA to the root holding NLTK data and models/benepar_en3",
+    "installation": "From the package root: python -m pip install -r requirements.txt",
+    "agentscope_legacy_source": "PycharmProjects/agentscope (retained for historical reference)",
+    "agentscope_upstream": "https://github.com/modelscope/agentscope/tree/abf57100790c9a66d3d34385d7463ea3b87d7282",
+    "install_spacy_model": "python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+    "nltk_datasets": [
+      "wordnet",
+      "omw-1.4",
+      "punkt",
+      "punkt_tab",
+      "averaged_perceptron_tagger_eng"
+    ],
+    "benepar_model": "Install benepar_en3 in LMA_NLTK_DATA/models/benepar_en3. Use an ASCII temporary directory for its loader.",
+    "language_tool": "Use Java 17 on PATH and set LTP_JAR_DIR_PATH to the extracted LanguageTool 6.4 directory containing languagetool-commandline.jar."
+  },
+  "data": {
+    "split_source": "datasets/v2_near_duplicate_isolated",
+    "test": "data/Test154/test.csv",
+    "dev": "data/Dev77/dev.csv",
+    "train": "data/Train540/train.csv",
+    "test_samples": 154,
+    "test_reference_spans": 212,
+    "eta": 0.6,
+    "delta": 0.5,
+    "paper_mapping": "experiments/paper_table_figure_mapping.csv",
+    "RQ4_responses_distribution": "local only, public distribution requires permission"
+  },
+  "commands": {
+    "demo": "python -B demo/app.py",
+    "pipeline_offline": "python -B -m pipeline.cli --input samples.json --responses replies.json --out out/pipeline",
+    "rq1_recompute": [
+      "table17",
+      "paired",
+      "groups",
+      "end-to-end-paper"
+    ],
+    "rq2_recompute": [
+      "table25",
+      "unified"
+    ],
+    "rq3_recompute": [
+      "rq3",
+      "scale"
+    ],
+    "recompute_template": "python -B recompute.py <task> --output out/<task>.json",
+    "rq4": "python -B experiments/RQ4/human_assistance/statistical_analysis.py --output out/rq4.json",
+    "rq1_rule_only": "python -B experiments/RQ1/overall_comparison/rule_only/run.py --output out/rule-only.json",
+    "rq1_llm_only_preflight": "python -B experiments/RQ1/overall_comparison/llm_only/run.py --run run2 --output out/llm-wire.json",
+    "supervised_training": "python -B experiments/RQ1/overall_comparison/training/train.py --weights <weights> --output out/training",
+    "rq2_ablation_preflight": "python -B experiments/RQ2/mechanism_ablation/implementation/run.py <A1|A2|A3> --output out/ablation",
+    "rq2_unified_preflight": "python -B experiments/RQ2/unified_pipeline/run.py --output out/unified",
+    "rq3_parameter_grid": "python -B experiments/RQ3/parameter_sensitivity/recompute_grid.py --output out/grid.csv",
+    "rq3_restore_cohorts": "python -B experiments/RQ3/training_size/run.py --output out/cohorts",
+    "rq3_plot4_5": "python -B experiments/RQ3/parameter_sensitivity/plot_grid.py --output out/plots",
+    "rq3_plot6": "python -B experiments/RQ3/training_size/plot_scale_sensitivity.py --output out/plots"
+  },
+  "pipeline_inputs": {
+    "formats": [
+      "JSON array",
+      "CSV"
+    ],
+    "required_fields": [
+      "sample_id",
+      "requirement",
+      "ambiguity_type"
+    ],
+    "offline_replies": "JSON object mapping sample IDs to raw model replies"
+  },
+  "statistics": {
+    "table18": {
+      "seed": 42,
+      "draws": 4000,
+      "resampling_unit": "paired Sample ID",
+      "multiplicity": "Holm, 15 comparisons",
+      "frozen_draws": "experiments/RQ1/statistical_significance/paired_draws.npz"
+    },
+    "rq3": {
+      "eta_grid": [
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ],
+      "delta_grid": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "train_sizes": [
+        135,
+        270,
+        405,
+        540
+      ],
+      "training_seeds": [
+        42,
+        123,
+        2026
+      ]
+    },
+    "rq4": {
+      "seed": 20261213,
+      "draws": 20000,
+      "design": "fixed before/after within person and case",
+      "pairs": 240,
+      "ratings": 960
+    }
+  },
+  "provenance": {
+    "RQ1_archive_roots": [
+      "v2_generalization_evaluation",
+      "m123_v4_test154_full_pipeline_final",
+      "repeated_runs_feasibility_audit",
+      "lmadetect_lmalocation_end_to_end"
+    ],
+    "RQ2_archive_roots": [
+      "m123_v4_pipeline_ablation",
+      "ablation_three_run_final",
+      "m123_v4_unified_and_explanation_ablation/table25_unified_pipeline"
+    ],
+    "RQ3_archive_root": "v2_generalization_evaluation/RQ1_scale_sensitivity",
+    "RQ4_archive_root": "RQ4/RQ4_XY20_v2_preparation",
+    "full_runs": "Run 1 uses archived Inspector evidence and candidate plan. Runs 2–3 generate live Inspector evidence.",
+    "ablation": "A1 disables pattern execution and injection. A2 uses a fixed generalist prompt. A3 bypasses Inspector, joint-2 and candidate validation; Run 1 reused 33 compatible archived Agent replies.",
+    "llm_only_profiles": "experiments/RQ1/overall_comparison/llm_only/run_profiles.json",
+    "unified_profile": "experiments/RQ2/unified_pipeline/run_configuration.json",
+    "rq3_sampling": "experiments/RQ3/training_size/sampling_protocol.json"
+  },
+  "limits": [
+    "Demo end-to-end is archive-only.",
+    "No pretrained weights or large language resources are included.",
+    "Public redistribution permissions are unresolved.",
+    "The verified package target is Windows on Python 3.11.18. Full retraining and full online experiments were not rerun.",
+    "External model and Java assets are not included. The end-to-end interface remains archive-only."
+  ]
+}

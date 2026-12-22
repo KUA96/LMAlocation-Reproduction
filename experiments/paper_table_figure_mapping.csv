@@ -1,0 +1,22 @@
+paper_table_or_figure,id,topic,asset_directory
+17,RQ1-01,六方法定位整体比较（table17_summary.csv；复算 recompute.py table17）,experiments/RQ1/overall_comparison
+19,RQ1-02,六类歧义的六种方法 Hit-F1 对比,experiments/RQ1/ambiguity_type
+20,RQ1-02,LMAlocation 六类歧义的五项定位指标,experiments/RQ1/ambiguity_type
+21,RQ1-03,单连续与多片段（table21_summary.csv，逐轮明细 table21_run_level_metrics.csv）,experiments/RQ1/trigger_structure
+22,RQ1-04,检测与类型识别（detection/detection_results.csv、type_confusion_matrix.csv）,experiments/RQ1/end_to_end
+23,RQ1-04,条件定位及完整定位（evaluation_136.json、evaluation_154.json）,experiments/RQ1/end_to_end
+24,RQ1-04,联合严格匹配与错误传播（正式检测、最终预测、公共 Test154 参考及 error_propagation）,experiments/RQ1/end_to_end
+18,RQ1-05,五基线配对统计（table18_summary.csv）,experiments/RQ1/statistical_significance
+25,RQ2-01,核心机制消融（table25_summary.csv、table25_run_level_metrics.csv）；运行入口 implementation/run.py,experiments/RQ2/mechanism_ablation
+26,RQ2-02,Unified LLM 对照（table26_summary.csv、table26_run_level_metrics.csv）；运行入口 run.py,experiments/RQ2/unified_pipeline
+27,RQ3-03,监督式基线训练规模（table27_summary.csv；table27_run_level_metrics.csv；run.py）,experiments/RQ3/training_size
+27,RQ3-04,训练规模配对统计（scale_paired_statistics.csv）,experiments/RQ3/training_size
+28,RQ4-02,正式前后测作答（participant_responses.xlsx；仅本地；prepare_data.py）,experiments/RQ4/human_assistance
+29,RQ4-02,正式前后测作答（participant_responses.xlsx；仅本地；prepare_data.py）,experiments/RQ4/human_assistance
+28,RQ4-03,辅助前后客观指标（table28_summary.csv；evaluate.py）,experiments/RQ4/human_assistance
+29,RQ4-04,主观帮助性（table29_summary.csv；evaluate.py）,experiments/RQ4/human_assistance
+28,RQ4-05,人工实验配对统计（statistical_analysis.py；data/Test154/test.csv）,experiments/RQ4/human_assistance
+29,RQ4-05,人工实验配对统计（statistical_analysis.py；data/Test154/test.csv）,experiments/RQ4/human_assistance
+图4,RQ3-02,图 4 不同命中覆盖阈值η下的Hit-F1变化（all_runs_grid.csv；recompute_grid.py；plot_grid.py）,experiments/RQ3/parameter_sensitivity
+图5,RQ3-02,图 5 不同位置匹配阈值δ下的Multi-F1变化（all_runs_grid.csv；recompute_grid.py；plot_grid.py）,experiments/RQ3/parameter_sensitivity
+图6,RQ3-03,图 6 不同训练规模下监督式基线的Hit-F1变化趋势（table27_summary.csv；plot_scale_sensitivity.py）,experiments/RQ3/training_size

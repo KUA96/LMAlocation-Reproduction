@@ -1,0 +1,18 @@
+{
+  "input_sha256": "5bcbf03367a0a60a5ce4b55011a08cd9c683bf07ba54973b2f3fe49820070f1d",
+  "source_sha256": "ed20296cf59ccc2d0f2c7bc5db51d4eb8c2b503c0616e012ec1f2349198d1ca2",
+  "parameters": {
+    "model": "deepseek-flash",
+    "temperature": 0.5,
+    "seed": 123,
+    "stream": false,
+    "max_tokens": 4096,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "prompt": "Locate the minimal ambiguity trigger in the supplied requirement under its supplied category. Treat local NLP observations and rule candidates as hints. Return only a JSON object with exactly sample_id, category, requirement, spans, explanation, readings, cause, status. Copy sample_id, category, and requirement verbatim. spans is an ordered array of independent objects with exactly text, start, end. Use zero-based half-open Python character offsets into requirement only, copy each span exactly, and keep disjoint components separate. explanation and cause are concise nonempty strings; readings is an array of two distinct nonempty strings. status is ok if spans is nonempty or empty if you cannot identify a trigger, in which case spans must be [].",
+  "cap_usd": "4.50",
+  "dataset": "M1-Test154-v0.2",
+  "reference_components": 212
+}

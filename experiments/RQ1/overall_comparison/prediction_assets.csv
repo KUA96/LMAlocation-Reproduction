@@ -1,0 +1,17 @@
+﻿method,run,file,n,empty,status,sha256
+Rule-only,single_run,experiments/RQ1/overall_comparison/predictions/Rule-only/single_run.json,154,52,"{""ok"": 154}",c9ef4a87e802ec085780ca9ee4dcdc4abc411ec92e40cb8b2ae3250848b0e202
+BERT-CRF,42,experiments/RQ1/overall_comparison/predictions/BERT-CRF/42.json,154,14,"{""unspecified"": 154}",e633387d7d24813603cee80acbb9a48db860e7bc110cd624928e556558512b13
+BERT-CRF,123,experiments/RQ1/overall_comparison/predictions/BERT-CRF/123.json,154,14,"{""unspecified"": 154}",9a801cc066f443e9bb8dfa8a62fc730332cc952cc5ba40cb64e1b3637140c292
+BERT-CRF,2026,experiments/RQ1/overall_comparison/predictions/BERT-CRF/2026.json,154,14,"{""unspecified"": 154}",cea38205efc41ac99e1e7df8fe41ca2d3110d81c073a6f9c9e150e40f1cef8d1
+RoBERTa-CRF,42,experiments/RQ1/overall_comparison/predictions/RoBERTa-CRF/42.json,154,17,"{""unspecified"": 154}",d89d0b1d0be028946d8e65a843c384a053cd4af11127a6551464b54bc017624b
+RoBERTa-CRF,123,experiments/RQ1/overall_comparison/predictions/RoBERTa-CRF/123.json,154,21,"{""unspecified"": 154}",b282ba16d49b2fb927eeaff7a3b6fc909bafe8d5d1044815c82a0dccdd53650f
+RoBERTa-CRF,2026,experiments/RQ1/overall_comparison/predictions/RoBERTa-CRF/2026.json,154,10,"{""unspecified"": 154}",77bef638c3b62e69eeb26521f055a06645e7b17ff634d9a9f9c597e757588376
+SpanBERT,42,experiments/RQ1/overall_comparison/predictions/SpanBERT/42.json,154,21,"{""unspecified"": 154}",23b6f1fb9200dce30db4dc6fd2b9aea448e252389e5974f8e8ce0427e29e0208
+SpanBERT,123,experiments/RQ1/overall_comparison/predictions/SpanBERT/123.json,154,33,"{""unspecified"": 154}",23d60a4bbcd678f6f7bf276925169f2c4d41ee124902222a50813c170d361c95
+SpanBERT,2026,experiments/RQ1/overall_comparison/predictions/SpanBERT/2026.json,154,22,"{""unspecified"": 154}",8576297cfa2690132dd2fa1cd3e130aa6810e30a2f42597ceee43cd3f07ed9c0
+LLM-only,run1,experiments/RQ1/overall_comparison/predictions/LLM-only/run1.json,154,95,"{""ok"": 59, ""output_truncated"": 94, ""no_output"": 1}",798888615b3cbead26ec68571286c849f419a67794d1c1b3179c8aca7f5ec484
+LMAlocation,run1,experiments/RQ1/overall_comparison/predictions/LMAlocation/run1.jsonl,154,3,"{""ok"": 150, ""contract"": 1, ""input"": 3}",b653ade5a9e28a9021103c28b534a50628e700df6a606f71b8e234398a866204
+LLM-only,run2,experiments/RQ1/overall_comparison/predictions/LLM-only/run2.json,154,75,"{""ok"": 79, ""output_truncated"": 72, ""no_output"": 2, ""unknown_delivery"": 1}",63ff94d6441c628d1df698a415add664c3c59fd53ddbda75ed5ae70a1ae9e0ee
+LMAlocation,run2,experiments/RQ1/overall_comparison/predictions/LMAlocation/run2.json,154,3,"{""ok"": 148, ""input"": 3, ""contract"": 3}",0401cb1dfb485cba5c9b400b074ab604488d477867684d9eadac69594dd36448
+LLM-only,run3,experiments/RQ1/overall_comparison/predictions/LLM-only/run3.json,154,74,"{""ok"": 80, ""output_truncated"": 64, ""unknown_delivery"": 8, ""no_output"": 2}",d261afaedf026d7f71f91ed7527d02931c480779921590d1669991e2e9cfef86
+LMAlocation,run3,experiments/RQ1/overall_comparison/predictions/LMAlocation/run3.json,154,1,"{""ok"": 149, ""input"": 1, ""contract"": 4}",7d64bb5da6f7c3dc4d35c1c824371d12b4d502bff53b98fd2801aceba2f493eb

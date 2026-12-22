@@ -1,0 +1,103 @@
+{
+  "model": "roberta_crf",
+  "encoder": "RobertaModel",
+  "layers": 12,
+  "hidden": 768,
+  "parameters": 124061970,
+  "weight_file_sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+  "config": {
+    "seed": 42,
+    "threads": 4,
+    "train_examples": 8,
+    "dev_examples": 4,
+    "batch_size": 2,
+    "learning_rate": 2e-05,
+    "epochs": 1
+  },
+  "train_ids": [
+    "semantic_002",
+    "semantic_006",
+    "syntax_005",
+    "syntactic_001",
+    "semantic_005",
+    "pragmatic_001",
+    "lexical_001",
+    "language_error_001"
+  ],
+  "dev_ids": [
+    "semantic_001",
+    "semantic_046",
+    "syntax_002",
+    "syntactic_002"
+  ],
+  "loss": [
+    0.9995074272155762,
+    0.9580355286598206,
+    0.8611758351325989,
+    0.8170665502548218
+  ],
+  "dev_loss": 0.6973060369491577,
+  "epoch_seconds": 2.339057100005448,
+  "process_peak_working_set": 2745847808,
+  "status": {
+    "forward": true,
+    "backward": true,
+    "optimizer_updates": 4,
+    "loss_all_finite": true,
+    "dev_gold_roundtrip": true
+  },
+  "dev_predictions": [
+    {
+      "sample_id": "semantic_001",
+      "prediction": [
+        {
+          "char_start": 29,
+          "char_end": 30,
+          "text": ".",
+          "type": "semantic"
+        }
+      ]
+    },
+    {
+      "sample_id": "semantic_046",
+      "prediction": [
+        {
+          "char_start": 42,
+          "char_end": 43,
+          "text": ".",
+          "type": "semantic"
+        }
+      ]
+    },
+    {
+      "sample_id": "syntax_002",
+      "prediction": []
+    },
+    {
+      "sample_id": "syntactic_002",
+      "prediction": []
+    }
+  ],
+  "decoder_fixtures": {
+    "crf_two_spans": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "span_head_two_spans": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  }
+}

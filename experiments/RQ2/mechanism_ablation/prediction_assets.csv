@@ -1,0 +1,10 @@
+﻿group,run,file
+A1,1,experiments/RQ2/mechanism_ablation/predictions/A1/run1.jsonl
+A1,2,experiments/RQ2/mechanism_ablation/predictions/A1/run2.json
+A1,3,experiments/RQ2/mechanism_ablation/predictions/A1/run3.json
+A2,1,experiments/RQ2/mechanism_ablation/predictions/A2/run1.jsonl
+A2,2,experiments/RQ2/mechanism_ablation/predictions/A2/run2.json
+A2,3,experiments/RQ2/mechanism_ablation/predictions/A2/run3.json
+A3,1,experiments/RQ2/mechanism_ablation/predictions/A3/run1.jsonl
+A3,2,experiments/RQ2/mechanism_ablation/predictions/A3/run2.json
+A3,3,experiments/RQ2/mechanism_ablation/predictions/A3/run3.json

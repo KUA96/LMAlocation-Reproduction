@@ -1,0 +1,17 @@
+{
+  "configuration": {
+    "authorized": true,
+    "model": "deepseek-flash",
+    "provider": "DeepSeek",
+    "api_version": "chat-completions",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "key_environment": "LMA_API_KEY",
+    "temperature": 0.5,
+    "max_tokens": 512,
+    "top_p": 1,
+    "timeout_seconds": 60,
+    "response_format": null,
+    "prompt_version": "1.0.0"
+  },
+  "prompt_sha256": "26dfbea96a995ae604ed172ba3719182ad8a279c71f0e29c49c8369a51dff4d7"
+}

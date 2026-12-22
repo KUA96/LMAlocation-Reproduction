@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LMAlocation · 歧义定位演示</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header><div class="bar"><a href="/" class="logo">LMAlocation</a></div></header>
+<main><section class="intro">
+  <h1>需求歧义定位</h1>
+</section>
+<div class="layout">
+<section class="card input">
+  <h2>分析输入</h2>
+  <form id="form">
+    <fieldset class="modes">
+      <legend>分析模式</legend>
+      <label><input type="radio" name="mode" value="localize" checked> 指定类型定位</label>
+      <label><input type="radio" name="mode" value="end_to_end"> 端到端分析</label>
+    </fieldset>
+    <label for="examples">已归档示例</label>
+    <select id="examples"><option value="">选择一条示例</option></select>
+    <label for="requirement">英文需求</label>
+    <textarea id="requirement" rows="5" maxlength="2000" required spellcheck="false"></textarea>
+    <div id="category-group"><label for="category">歧义类型</label>
+    <select id="category" required>
+      <option value="">选择已知歧义类型</option>
+      <option value="lexical">Lexical · 词汇歧义</option>
+      <option value="syntactic">Syntactic · 句法歧义</option>
+      <option value="semantic">Semantic · 语义歧义</option>
+      <option value="pragmatic">Pragmatic · 语用歧义</option>
+      <option value="syntax">Grammatical · 语法歧义</option>
+      <option value="language_error">Language Error · 语言错误</option>
+    </select>
+    </div>
+    <button id="analyze" disabled>开始实时分析</button>
+    <p id="availability" class="hint"></p>
+  </form>
+  <p id="progress" class="hint" role="status" hidden>正在分析需求…</p>
+  <p id="error" role="alert" class="error"></p>
+</section>
+<section class="card output" aria-label="分析结果">
+  <div class="title-row"><h2>最终定位</h2><button id="copy" class="secondary" hidden>复制定位</button></div>
+  <p id="empty" class="hint">选择一条归档示例，即可查看真实历史结果。</p>
+  <div id="result" hidden>
+    <section class="result-section">
+      <h3>检测与类型识别</h3>
+      <div id="detection-result"></div>
+    </section>
+    <section class="result-section">
+      <h3>定位状态</h3>
+      <div id="result-status"></div>
+    </section>
+    <section class="result-section">
+      <h3>原始需求语句</h3>
+      <p id="highlight" class="requirement"></p>
+    </section>
+    <section class="result-section">
+      <h3>最终定位与解释</h3>
+      <div class="result-item"><h4>定位</h4><ul id="locations" class="spans"></ul></div>
+      <div class="result-item"><h4>成因</h4><p id="cause" class="result-text"></p></div>
+      <div class="result-item"><h4>候选解释</h4><div id="readings" class="readings"></div></div>
+      <div class="result-item"><h4>澄清建议</h4><div id="clarifications"></div></div>
+    </section>
+  </div>
+</section>
+</div></main>
+</body></html>

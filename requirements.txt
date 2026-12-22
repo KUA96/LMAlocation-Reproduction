@@ -1,0 +1,26 @@
+# Complete LMAlocation environment. Run pip from this repository root.
+# Python 3.11.18. Conda users may use environment.yml as a bootstrap.
+# Model assets are separate: en_core_web_sm 3.8.0, NLTK data and benepar_en3.
+# For full Language Error evidence, supply Java 17 and the LanguageTool 6.4 JAR.
+numpy==1.26.2
+scipy==1.15.3
+fastapi==0.115.8
+uvicorn==0.34.0
+httpx==0.27.2
+pydantic==2.10.6
+nltk==3.9.1
+loguru==0.6.0
+spacy==3.8.4
+benepar==0.2.0
+transformers==4.40.2
+tokenizers==0.19.1
+openai==1.3.0
+pandas==2.2.3
+chardet==7.7.0
+torch==2.15.0
+sentencepiece==0.2.0
+matplotlib==3.8.2
+openpyxl==3.1.5
+psutil==7.2.2
+# Built from AgentScope upstream commit abf57100790c9a66d3d34385d7463ea3b87d7282.
+./PycharmProjects/agentscope/agentscope-0.1.2.dev0-py3-none-any.whl

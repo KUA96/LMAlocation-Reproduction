@@ -1,0 +1,2 @@
+{"batch_size":4,"learning_rate":0.00002,"epochs":10,"patience":3,"seed":42,"threads":8,"max_length":128,
+ "thresholds":[0,-1,-0.5,0.5,1,-2,2,-4],"caps":[8,4]}

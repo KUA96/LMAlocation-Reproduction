@@ -1,0 +1,89 @@
+{
+  "model": "spanbert",
+  "encoder": "BertModel",
+  "layers": 12,
+  "hidden": 768,
+  "parameters": 107822721,
+  "weight_file_sha256": "d6d612f9746de20e4afe54dbd2a8bd2f5da516776a44243c2ad388be277449d2",
+  "config": {
+    "seed": 42,
+    "threads": 4,
+    "train_examples": 8,
+    "dev_examples": 4,
+    "batch_size": 2,
+    "learning_rate": 2e-05,
+    "epochs": 1
+  },
+  "train_ids": [
+    "semantic_002",
+    "semantic_006",
+    "syntax_005",
+    "syntactic_001",
+    "semantic_005",
+    "pragmatic_001",
+    "lexical_001",
+    "language_error_001"
+  ],
+  "dev_ids": [
+    "semantic_001",
+    "semantic_046",
+    "syntax_002",
+    "syntactic_002"
+  ],
+  "loss": [
+    0.688289999961853,
+    0.6868741512298584,
+    0.6840450167655945,
+    0.6755518913269043
+  ],
+  "dev_loss": 0.6693005561828613,
+  "epoch_seconds": 1.8646792999934405,
+  "process_peak_working_set": 2353135616,
+  "status": {
+    "forward": true,
+    "backward": true,
+    "optimizer_updates": 4,
+    "loss_all_finite": true,
+    "dev_gold_roundtrip": true
+  },
+  "dev_predictions": [
+    {
+      "sample_id": "semantic_001",
+      "prediction": []
+    },
+    {
+      "sample_id": "semantic_046",
+      "prediction": []
+    },
+    {
+      "sample_id": "syntax_002",
+      "prediction": []
+    },
+    {
+      "sample_id": "syntactic_002",
+      "prediction": []
+    }
+  ],
+  "decoder_fixtures": {
+    "crf_two_spans": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "span_head_two_spans": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  }
+}
